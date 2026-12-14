@@ -195,6 +195,7 @@ Some often used **Mathematic Symbols** can refer this [page](https://github.com/
 - #### LLM
   - [WFGY](https://github.com/onestardao/WFGY) - Open source framework and TXT/PDF pack for debugging and stress testing large language models using a 16 Problem Map of failure modes. Includes a PDF book (WFGY 1.0), practical RAG clinics (WFGY 2.0), and a long-horizon TXT playground (WFGY 3.0) for studying LLM behaviour.
   - [How to Build Optimal AI Agents That Actually Work](https://www.freecodecamp.org/news/how-to-build-optimal-ai-agents-that-actually-work-a-handbook-for-devs/) - A freeCodeCamp handbook for developers on designing and building effective AI agents.
+  - [The AI Engineer's Field Guide](https://ai-purplemaple.com/learn/en/books/ai-engineering/) - Free open-access online handbook covering LLM fundamentals, RAG pipelines, AI agents, MCP, evaluation, and production deployment with runnable Python 3.12 examples (available in English, Simplified Chinese, and Traditional Chinese).
 - #### NLP
   - [XLNet](https://arxiv.org/pdf/1906.08237.pdf) - [repo](https://github.com/zihangdai/xlnet) XLNet: Generalized Autoregressive Pretraining for Language Understanding
   - [BERT](https://arxiv.org/pdf/1810.04805.pdf) - Pre-training of Deep Bidirectional Transformers for Language Understanding
